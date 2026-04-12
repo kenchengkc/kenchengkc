@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning about **Amazon Elastic Compute Cloud (EC2)**
 
-- 🤝 I’m looking to collaborate on **full-stack and ML/AI projects**
+- 🤝 I’m looking to collaborate on **projects looking to apply ML/AI into interesting fields from traffic engineering to Formula 1 race-car design!**
 
 - 💬 Ask me about **my deep learning research publications** [(Read them here!)](https://www.researchgate.net/profile/Ken-Cheng-17)
 
