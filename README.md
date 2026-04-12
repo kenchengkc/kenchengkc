@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning about **LightGBM and Kubernetes**
 
-- 🤝 I’m looking to collaborate on **projects that apply ML/AI into interesting fields from traffic engineering to options trading!**
+- 🤝 I’m looking to collaborate on **projects that apply AI/ML into interesting fields from traffic engineering to options trading!**
 
 - 💬 Ask me about **my deep learning research publications** [(Read them here!)](https://www.researchgate.net/profile/Ken-Cheng-17)
 
