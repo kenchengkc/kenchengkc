@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ken Cheng</h1>
 <h3 align="center">A CS major at Columbia University who is hungry to develop creative solutions to real-world problems.</h3>
 
-- 🌱 I’m currently learning about **LightGBM and Kubernetes**
+- 🌱 I’m currently learning about **Redis and Kubernetes**
 
 - 🤝 I’m looking to collaborate on **projects that apply AI/ML into interesting fields from traffic engineering to options trading!**
 
