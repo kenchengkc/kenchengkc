@@ -1,18 +1,23 @@
-<h1 align="center">Hi 👋, I'm Ken Cheng</h1>
-<h3 align="center">A CS major at Columbia University who is hungry to develop creative solutions to real-world problems.</h3>
+# Ken Cheng
 
-- 🌱 I’m currently learning about **Redis and Kubernetes**
+I study computer science at Columbia and work on ML infrastructure. At Amazon, I built a service that traces dependencies between forecasting models. At Columbia’s Creative Machines Lab, I study how to detect misleading answers from language models.
 
-- 🤝 I’m looking to collaborate on **projects that apply AI/ML models and infrastructure into interesting fields from traffic engineering to options trading!**
+[Website](https://kencheng.me) · [Publications](https://scholar.google.com/citations?user=BqzD0KkAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/kenchengkc/) · [Email](mailto:kc3843@columbia.edu)
 
-- 💬 Ask me about **my deep learning research publications** [(Read them here!)](https://www.researchgate.net/profile/Ken-Cheng-17)
+## Selected projects
 
-- 📫 Reach out to me at **kc3843@columbia.edu**
+- **[Revision Index](https://github.com/kenchengkc/temporal-correctness)** · Rust, Python
 
-- 🏎️ Fun fact: **I love Formula 1 and all other motorsports!**
+  Which documents could a retriever have seen when a question was asked? I built an [interval tree](https://github.com/kenchengkc/temporal-correctness/blob/main/src/retrieval.rs) for exact historical search. Across seven scikit-learn releases, matching document IDs alone credited 296 hits from the wrong revision.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kenchengkc) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kc3843@columbia.edu) 
+- **[MLflow trace archival](https://github.com/kenchengkc/mlflow-trace-archive-bench)** · PostgreSQL, Python
 
-## 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge)  ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+  I tested three queries for finding the next 100 traces to archive. With 95% of eligible traces archived, a bounded probe was fastest when the oldest traces were archived first. A global scan was fastest when archives were scattered.
+
+- **[Quantiv](https://github.com/kenchengkc/quantiv)** · Python, TypeScript, LightGBM
+
+  I forecast the size of stock moves around earnings and [publish forecasts before announcements](https://usequantiv.com/validation). In a historical replay of 130,236 forecasts, calibrating the benchmarks narrowed the model’s mean absolute error advantage from 17.70% to 4.62%.
+
+- **[Aster](https://github.com/kenchengkc/aster-hpo)** · Python, C++, CUDA
+
+  I built a parallel optimizer for simulations. It compares hedges on the same price paths, drops weaker candidates early and tests the winner on fresh paths. [CPU and GPU measurements](https://github.com/kenchengkc/aster-hpo/tree/main/docs/evidence/cuda-launch-2026-11-04)
