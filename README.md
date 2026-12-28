@@ -1,6 +1,6 @@
 # Ken Cheng
 
-I study computer science at Columbia and work on ML infrastructure. At Amazon, I built a service that traces dependencies between forecasting models. At Columbia’s Creative Machines Lab, I study how to detect misleading answers from language models.
+I study computer science at Columbia (Class of 2028) and work on ML infrastructure. At Amazon, I built a service that traces dependencies between forecasting models. At Columbia’s Creative Machines Lab, I study how to detect misleading answers from language models.
 
 [Website](https://kencheng.me) · [Publications](https://scholar.google.com/citations?user=BqzD0KkAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/kenchengkc/) · [Email](mailto:kc3843@columbia.edu)
 
@@ -12,7 +12,7 @@ I study computer science at Columbia and work on ML infrastructure. At Amazon, I
 
 - **[MLflow trace archival](https://github.com/kenchengkc/mlflow-trace-archive-bench)** · PostgreSQL, Python
 
-  I tested three queries for finding the next 100 traces to archive. With 95% of eligible traces archived, a bounded probe was fastest when the oldest traces were archived first. A global scan was fastest when archives were scattered.
+  I tested three queries for finding the next 100 traces to archive. With 95% of eligible traces archived, a bounded probe was fastest when the oldest traces were archived first. A global scan was fastest when archives were scattered. I also [proposed writing both archive tags in one SQL statement](https://github.com/mlflow/mlflow/pull/28241).
 
 - **[Quantiv](https://github.com/kenchengkc/quantiv)** · Python, TypeScript, LightGBM
 
